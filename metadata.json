@@ -1,0 +1,6 @@
+{
+  "name": "Gold Crown Business Group (Pty) Ltd",
+  "description": "Modern corporate and e-commerce web application for Gold Crown Business Group (Pty) Ltd, operating Gold Crown FX and Gold Crown Eggs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
